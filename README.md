@@ -3,8 +3,6 @@
 AI engineer in Hyderabad. I build LLM and speech systems and take them all the way to deployment:
 fine-tuning, quantization for edge hardware, and the APIs and apps around them.
 
-- **Now:** AI Full Stack Developer at Mondee, building Indic-language medical voice-to-voice AI
-  (speech recognition, MedGemma reasoning, speech synthesis with voice cloning).
 - **Before:** Research intern with Bhashini at IIIT Hyderabad. Built offline text-to-speech for
   8 Indic languages and shipped it on Android with ONNX INT8.
 - **Also:** Founder of AtomAI, an AI and software studio, and Axamine AI, a healthcare AI venture.
